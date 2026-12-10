@@ -1,5 +1,5 @@
 import chalk from 'chalk';
-import { createBooking, verifyUniqueBookings } from './ticketUtils.js';
+import { createBooking, verifyUniqueBookings } from './Utils.js';
 
 const bookings = [
     createBooking("Arun", "Interstellar", 2),
