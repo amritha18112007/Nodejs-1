@@ -7,9 +7,15 @@
   "type": "commonjs",
   "main": "registration.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "registration": "node registration/index.js",
+    "ticket": "node ticket/index.js",
+    "travel": "node travel/index.js",
+    "start": "node registration/index.js && node ticket/index.js && node travel/index.js"
   },
   "dependencies": {
+    "chalk": "^6.0.1",
+    "dayjs": "^1.11.23",
+    "uuid": "^14.0.3",
     "validator": "^13.15.35"
   }
 }

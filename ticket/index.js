@@ -11,13 +11,13 @@ const bookings = [
 console.log(chalk.cyan.bold("\n========== MOVIE TICKET BOOKINGS ==========\n"));
 
 bookings.forEach((booking, index) => {
-    console.log(chalk.yellow.bold(`Booking ${index + 1}`));
+    console.log(chalk.yellow.bold(`Booking ${index + 1}\n`));
     console.log(chalk.green("Booking ID    : ") + booking.bookingId);
     console.log(chalk.green("Customer Name : ") + booking.customerName);
     console.log(chalk.green("Movie         : ") + booking.movie);
     console.log(chalk.green("Seats         : ") + booking.seats);
-    console.log(chalk.gray("------------------------------------------"));
+    console.log(chalk.gray("------------------------------------------\n"));
 });
 const isUnique = verifyUniqueBookings(bookings);
-console.log(isUnique ? chalk.green.bold("\nAll booking IDs are unique!")
-    : chalk.red.bold("\nDuplicate booking IDs found!"));
+console.log(isUnique ? chalk.green.bold("\nAll booking IDs are unique!\n")
+    : chalk.red.bold("\nDuplicate booking IDs found!\n"));
