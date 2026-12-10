@@ -1,5 +1,7 @@
-import {validateDate,isDepartureValid,isReturnValid,daysRemaining,tripDuration,
-    formatDate,getDepartureDay,cancellationDeadline,reminderDate,estimatedExpense}
+import {
+    validateDate, isDepartureValid, isReturnValid, daysRemaining, tripDuration,
+    formatDate, getDepartureDay, cancellationDeadline, reminderDate, estimatedExpense
+}
     from './DateUtil.js';
 
 const booking = {
@@ -47,7 +49,7 @@ console.log("Cancellation Deadline:", cancellationDeadline(booking.departureDate
 console.log("Reminder Date:", reminderDate(booking.departureDate));
 console.log("Estimated Expense: ₹" + expense);
 
-if (bookingValid && departureValid && returnValid &&departureCheck && returnCheck) 
+if (bookingValid && departureValid && returnValid && departureCheck && returnCheck)
     console.log("\nTravel Booking Successful!");
-else 
+else
     console.log("\nInvalid Travel Booking!");

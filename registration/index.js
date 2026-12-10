@@ -1,6 +1,6 @@
 import chalk from 'chalk';
-import {validateName,validateEmail,validatePassword,validatePhone,validateWebsite,validateDateOfBirth,validatePostalCode}
- from './validation.js';
+import { validateName, validateEmail, validatePassword, validatePhone, validateWebsite, validateDateOfBirth, validatePostalCode }
+    from './validation.js';
 
 const user = {
     name: "Arun Kumar",

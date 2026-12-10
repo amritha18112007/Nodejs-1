@@ -1,5 +1,5 @@
 import chalk from 'chalk';
-import {createBooking,verifyUniqueBookings} from './ticketUtils.js';
+import { createBooking, verifyUniqueBookings } from './ticketUtils.js';
 
 const bookings = [
     createBooking("Arun", "Interstellar", 2),
@@ -19,5 +19,5 @@ bookings.forEach((booking, index) => {
     console.log(chalk.gray("------------------------------------------"));
 });
 const isUnique = verifyUniqueBookings(bookings);
-console.log(isUnique? chalk.green.bold("\nAll booking IDs are unique!")
-: chalk.red.bold("\nDuplicate booking IDs found!"));
+console.log(isUnique ? chalk.green.bold("\nAll booking IDs are unique!")
+    : chalk.red.bold("\nDuplicate booking IDs found!"));
